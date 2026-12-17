@@ -1,0 +1,28 @@
+# Player data — never commit
+saves/
+voices/
+*.onnx
+voices-v1.0.bin
+
+# Built game + build temp
+IronCharter/
+dist/
+build/
+.build-tmp/
+*.spec.bak
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Internal dev material
+dev/
+docs/dev-reports/
